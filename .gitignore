@@ -1,0 +1,90 @@
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Gradle
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Kotlin specific
+*.class
+*.kts~
+*.log
+
+# Android Studio Navigation Safe Args (optional)
+build/generated/
+
+# Jetpack Compose (UI build artifacts)
+*.cache/
+*.cachestore/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Crashlytics / Firebase
+fabric.properties
+crashlytics.properties
+
+# Signing keys (never commit these!)
+**/keystore.properties
+**/release.keystore
+**/debug.keystore
+
+# NDK
+.cxx/
+
+# Packaging
+*.apk
+*.ap_
+*.aab
+
+# Unit test reports
+/test-results/
+/test-report/
+
+# Android Studio captures (optional)
+captures/
+
+# Misc
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/compiler.xml
+.idea/gradle.xml
+.idea/markdown-navigator.xml
+.idea/runConfigurations/
+.idea/vcs.xml
+
+# JetBrains Rider
+.idea/.idea.Rider/
+
+# JetBrains IDEs
+*.shelf/
+
+
